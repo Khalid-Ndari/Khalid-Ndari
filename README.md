@@ -16,7 +16,7 @@ My path into analytics started in healthcare: as a Medical Laboratory Technologi
 | Project | Business question | Tools |
 |---|---|---|
 | **[Hospital Laboratory Performance Analytics](https://github.com/Khalid-Ndari/hospital-lab-performance-powerbi)** | Where are lab delays, repeat work and reagent costs concentrated? | Power BI, DAX, Power Query, SQL |
-| *Alberta Methane Performance & Review Prioritization* | *Coming soon* | Fabric, Power BI |
+| [GreenFlow Alberta — Methane Review Prioritization](https://github.com/Khalid-Ndari/greenflow-alberta) | Which Alberta oil operators should be reviewed first for methane venting and flaring? | Azure Data Factory, Azure SQL, Power BI, DAX |
 
 ## 🎯 Currently
 - 🎓 Finishing SAIT's BI program

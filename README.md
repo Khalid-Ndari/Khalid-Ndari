@@ -8,6 +8,7 @@ My path into analytics started in healthcare: as a Medical Laboratory Technologi
 ![SQL](https://img.shields.io/badge/SQL-T--SQL-blue)
 ![Power BI](https://img.shields.io/badge/Power%20BI-DAX-yellow)
 ![Power Query](https://img.shields.io/badge/Power%20Query-M-2C7BB6)
+![Fabric](https://img.shields.io/badge/Microsoft-Fabric-0078D4)
 ![Azure](https://img.shields.io/badge/Azure-Data%20Factory%20%7C%20SQL-0078D4)
 ![Excel](https://img.shields.io/badge/Excel-Advanced-217346)
 ![Python](https://img.shields.io/badge/Python-Basic-3776AB)

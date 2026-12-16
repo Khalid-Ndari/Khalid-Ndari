@@ -21,7 +21,6 @@ My path into analytics started in healthcare: as a Medical Laboratory Technologi
 
 ## 🎯 Currently
 - 🎓 Finishing SAIT's BI program
-- 📜 Preparing for **Microsoft PL-300** (Power BI Data Analyst), then DP-600
 - 🏥 Especially interested in **healthcare analytics**
 
 ## 🌐 Languages
